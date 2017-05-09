@@ -1,1 +1,1 @@
-Welcome to the kinto-api.js wiki!
+Welcome to the kinto-http.js wiki!
