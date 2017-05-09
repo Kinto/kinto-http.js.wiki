@@ -13,3 +13,12 @@ The git changelog alias is:
 ```
 changelog = "!f() { r=${1:-`git describe --tags --abbrev=0`..HEAD    }; echo Changelog for $r; git log --reverse --no-merges --format='* %s' $r; }; f"
 ```
+
+Or, in fish:
+
+```fish
+function changelog --description 'Generate a changelog since the last tag'
+    set -l last_tag (git describe --tags --abbrev=0)
+    git log --reverse --no-merges --format='* %s' {$last_tag}..HEAD
+end
+```
