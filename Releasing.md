@@ -5,7 +5,7 @@
 1. Merge the PR
 1. From master, `$ git tag vX.X.X` and `$ git push origin vX.X.X`
 1. `$ npm run publish-to-npm`
-2. Ensure the cdn URL is updated appropriately: https://npmcdn.com/kinto-client/dist/kinto-client.min.js
+2. Ensure the cdn URL is updated appropriately: https://npmcdn.com/kinto-http/dist/kinto-http.min.js
 
 
 The git changelog alias is:
